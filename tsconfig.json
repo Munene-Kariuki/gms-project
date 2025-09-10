@@ -1,3 +1,41 @@
+// {
+//   "compilerOptions": {
+//     "target": "ES2020",
+//     "useDefineForClassFields": true,
+//     "lib": ["ES2020", "DOM", "DOM.Iterable"],
+//     "module": "ESNext",
+//     "skipLibCheck": true,
+
+//     /* Bundler mode */
+//     "moduleResolution": "bundler",
+//     "allowImportingTsExtensions": true,
+//     "resolveJsonModule": true,
+//     "isolatedModules": true,
+//     "noEmit": true,
+//     "jsx": "react-jsx",
+//     "jsxImportSource": "react",
+
+//     /* Type Checking */
+//     "strict": true,
+//     "noUnusedLocals": true,
+//     "noUnusedParameters": true,
+//     "noFallthroughCasesInSwitch": true,
+
+//     /* Additional Options */
+//     "allowJs": true,
+//     "esModuleInterop": true,
+//     "forceConsistentCasingInFileNames": true
+//   },
+//   "include": [
+//     "src",
+//     "vite.config.ts"
+//   ],
+//   "references": [
+//     { "path": "./tsconfig.node.json" }
+//   ]
+// }
+
+
 {
   "compilerOptions": {
     "target": "ES2020",
@@ -13,7 +51,6 @@
     "isolatedModules": true,
     "noEmit": true,
     "jsx": "react-jsx",
-    "jsxImportSource": "react",
 
     /* Type Checking */
     "strict": true,
@@ -24,13 +61,14 @@
     /* Additional Options */
     "allowJs": true,
     "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+    "declaration": false,
+    "declarationMap": false
   },
-  "include": [
-    "src",
-    "vite.config.ts"
-  ],
+  "include": ["src"],
+  "exclude": ["node_modules", "**/*.d.ts"],
   "references": [
     { "path": "./tsconfig.node.json" }
   ]
 }
+

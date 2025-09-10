@@ -1,11 +1,10 @@
 {
   "compilerOptions": {
-    "jsx": "react",
-    "esModuleInterop": true,
-    "target": "es6",
-    "module": "commonjs",
-    "strict": true,
-    "composite": true
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true
   },
-  "include": ["src/**/*", "vite.config.js"]
+  "include": ["vite.config.js", "vite.config.ts"]
 }
